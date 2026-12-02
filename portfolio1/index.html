@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100e11">
+  <meta name="description" content="Dinesh Varma Bhetalam, Computer Science Freshman at Manipal Institute of Technology with an interest in finance and economics.">
+  <title>Dinesh Varma Bhetalam | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="scene" aria-hidden="true">
+    <div class="scene-fallback"></div>
+    <canvas id="race-canvas"></canvas>
+    <div class="scene-wash"></div>
+    <div class="viewport-lines"></div>
+  </div>
+
+  <header class="topbar glass">
+    <a class="brand" href="#home" aria-label="Dinesh Varma Bhetalam, home"><span>DVB</span></a>
+    <nav class="site-nav" aria-label="Portfolio">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="motion-toggle" class="motion-toggle" type="button" aria-label="Pause race animation" title="Pause race animation" hidden>
+      <span class="motion-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="stage stage--hero" id="home" data-stage data-car="right" aria-labelledby="home-title">
+      <div class="hero glass">
+        <p class="location"><span class="status-dot" aria-hidden="true"></span>Hyderabad, Telangana, India</p>
+        <h1 id="home-title">Dinesh Varma <span>Bhetalam</span></h1>
+        <p class="role">Computer Science Freshman</p>
+        <a class="drive-link" href="#about"><span>Scroll to drive</span><span class="arrow" aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="stage stage--right" id="about" data-stage data-car="left" aria-labelledby="about-title">
+      <article class="panel glass">
+        <h2 id="about-title">About</h2>
+        <p class="summary">Hi, I am a computer science freshman deeply interested in finance and economics, trying and exploring new opportunities coming my way to expand my knowledge in fields revolving around computers, mathematics and markets.</p>
+      </article>
+    </section>
+
+    <section class="stage" id="education" data-stage data-car="right" aria-labelledby="education-title">
+      <article class="panel glass">
+        <h2 id="education-title">Education</h2>
+        <div class="education">
+          <p class="metadata"><time datetime="2026">2026</time>–<time datetime="2030">2030</time></p>
+          <h3>Manipal Institute of Technology</h3>
+          <p>Bachelor of Technology, Computer Science</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="stage stage--right stage--skills" id="skills" data-stage data-car="left" aria-labelledby="skills-title">
+      <article class="panel glass">
+        <h2 id="skills-title">Skills</h2>
+        <ul class="skill-list" aria-label="Top skills">
+          <li>Financial Analysis</li>
+          <li>Valuation Principles</li>
+          <li>Leveraged Finance</li>
+          <li>Cash Flow</li>
+          <li>Capital Budgeting</li>
+        </ul>
+        <div class="profile-details">
+          <section aria-labelledby="certifications-title">
+            <h3 id="certifications-title">Certifications</h3>
+            <ul>
+              <li>Bloomberg Finance Fundamentals</li>
+              <li>Corporate Finance</li>
+            </ul>
+          </section>
+          <section aria-labelledby="languages-title">
+            <h3 id="languages-title">Languages</h3>
+            <dl>
+              <div><dt>English</dt><dd>Full Professional</dd></div>
+              <div><dt>French</dt><dd>Elementary</dd></div>
+            </dl>
+          </section>
+        </div>
+      </article>
+    </section>
+
+    <section class="stage stage--last" id="contact" data-stage data-car="right" aria-labelledby="contact-title">
+      <article class="panel glass">
+        <h2 id="contact-title">Contact</h2>
+        <div class="contact-links">
+          <a href="mailto:dineshvarmabhetalam@gmail.com">
+            <span><span class="metadata">Email</span><span>dineshvarmabhetalam@gmail.com</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="https://www.linkedin.com/in/dinesh-varma-bhetalam-2927263b6">
+            <span><span class="metadata">LinkedIn</span><span>Dinesh Varma Bhetalam</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <a class="return-link" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+      </article>
+    </section>
+  </main>
+
+  <div class="telemetry glass" aria-hidden="true">
+    <div id="speed-display" class="telemetry-speed" hidden>
+      <span class="telemetry-label">Sim speed</span>
+      <div><span id="speed-value">000</span> <span class="telemetry-unit">km/h</span></div>
+    </div>
+    <div class="telemetry-progress">
+      <div class="telemetry-heading"><span class="telemetry-label">Lap progress</span><span id="progress-value">00%</span></div>
+      <div class="lap-track"><span id="lap-fill"></span></div>
+    </div>
+  </div>
+</body>
+</html>
